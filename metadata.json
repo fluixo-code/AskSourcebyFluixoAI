@@ -1,0 +1,6 @@
+{
+  "name": "AskSource",
+  "description": "Chat with any information source by adding URL groups on any specific topic of choice. Find and upload the URLs to give Gemini context for your prompt using the URL Context tool.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
